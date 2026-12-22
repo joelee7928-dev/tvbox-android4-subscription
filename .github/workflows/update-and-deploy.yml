@@ -1,0 +1,35 @@
+name: Update subscription and deploy to Cloudflare Pages
+on:
+  schedule:
+    - cron: "17 19 * * *"   # daily 03:17 Beijing
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Generate subscription
+        run: python3 generate.py
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tvbox-android4.json public/
+          if git diff --cached --quiet; then echo "no change"; else
+            git commit -m "chore: auto-update subscription $(date -u +%F)"
+            git push
+          fi
+      - name: Deploy to Cloudflare Pages
+        if: ${{ vars.CF_PAGES_ENABLED == 'true' }}
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages deploy public --project-name=tvbox-android4-subscription --branch=main
