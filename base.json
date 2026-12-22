@@ -1,0 +1,191 @@
+{
+ "lives": [
+  {
+   "name": "默认直播(自有订阅) (https)",
+   "type": 0,
+   "url": "https://iptv.tsjy3703.kdns.fr/interface.m3u",
+   "playerType": 1,
+   "ua": "okhttp/3.8.1",
+   "timeout": 20,
+   "epg": "http://epg.cdn.loc.cc/?ch={name}&date={date}",
+   "logo": "https://logo.wyfc.qzz.io/{name}.png"
+  },
+  {
+   "name": "俊佬综合",
+   "type": 0,
+   "url": "http://home.jundie.top:81/Cat/tv/live.txt",
+   "playerType": 1,
+   "timeout": 20,
+   "epg": "http://epg.cdn.loc.cc/?ch={name}&date={date}",
+   "logo": "https://logo.wyfc.qzz.io/{name}.png"
+  },
+  {
+   "name": "小盒子直播",
+   "type": 0,
+   "url": "http://xhztv.top/xhz/live.txt",
+   "playerType": 1,
+   "timeout": 20,
+   "epg": "http://epg.cdn.loc.cc/?ch={name}&date={date}",
+   "logo": "https://logo.wyfc.qzz.io/{name}.png"
+  },
+  {
+   "name": "综合直播",
+   "type": 0,
+   "url": "http://193.123.86.190:14888/TV/iptv.php",
+   "playerType": 1,
+   "timeout": 20,
+   "epg": "http://epg.cdn.loc.cc/?ch={name}&date={date}",
+   "logo": "https://logo.wyfc.qzz.io/{name}.png"
+  },
+  {
+   "name": "zbds ipv4 (https)",
+   "type": 0,
+   "url": "https://live.zbds.top/tv/iptv4.m3u",
+   "playerType": 1,
+   "ua": "okhttp/3.8.1",
+   "timeout": 20,
+   "epg": "http://epg.cdn.loc.cc/?ch={name}&date={date}",
+   "logo": "https://logo.wyfc.qzz.io/{name}.png"
+  },
+  {
+   "name": "YanG综合 (https)",
+   "type": 0,
+   "url": "https://tv.iill.top/m3u/Gather",
+   "playerType": 1,
+   "ua": "okhttp/3.15",
+   "timeout": 20,
+   "epg": "http://epg.cdn.loc.cc/?ch={name}&date={date}"
+  },
+  {
+   "name": "咪咕 (https)",
+   "type": 0,
+   "url": "https://develop202.github.io/migu_video/interface.txt",
+   "playerType": 1,
+   "timeout": 20,
+   "epg": "http://epg.cdn.loc.cc/?ch={name}&date={date}"
+  },
+  {
+   "name": "Kimentanm (https)",
+   "type": 0,
+   "url": "https://ghproxy.net/https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
+   "playerType": 1,
+   "timeout": 20,
+   "epg": "http://epg.cdn.loc.cc/?ch={name}&date={date}",
+   "logo": "https://logo.wyfc.qzz.io/{name}.png"
+  },
+  {
+   "name": "B站直播 (https)",
+   "type": 0,
+   "url": "https://sub.ottiptv.cc/bililive.m3u",
+   "playerType": 1,
+   "timeout": 20
+  },
+  {
+   "name": "斗鱼一起看 (https)",
+   "type": 0,
+   "url": "https://sub.ottiptv.cc/douyuyqk.m3u",
+   "playerType": 1,
+   "timeout": 20
+  },
+  {
+   "name": "虎牙一起看 (https)",
+   "type": 0,
+   "url": "https://sub.ottiptv.cc/huyayqk.m3u",
+   "playerType": 1,
+   "timeout": 20
+  },
+  {
+   "name": "YY轮播 (https)",
+   "type": 0,
+   "url": "https://sub.ottiptv.cc/yylunbo.m3u",
+   "playerType": 1,
+   "timeout": 20
+  }
+ ],
+ "parses": [
+  {
+   "name": "Json聚合",
+   "type": 3,
+   "url": "Demo"
+  },
+  {
+   "name": "虾米 (https)",
+   "type": 0,
+   "url": "https://jx.xmflv.com/?url="
+  },
+  {
+   "name": "m3u8 (https)",
+   "type": 0,
+   "url": "https://jx.m3u8.tv/jiexi/?url="
+  },
+  {
+   "name": "云解析 (https)",
+   "type": 0,
+   "url": "https://jx.yparse.com/index.php?url="
+  },
+  {
+   "name": "盘古/PM (https)",
+   "type": 0,
+   "url": "https://www.playm3u8.cn/jiexi.php?url="
+  },
+  {
+   "name": "CK (https)",
+   "type": 0,
+   "url": "https://www.ckplayer.vip/jiexi/?url="
+  },
+  {
+   "name": "爱豆 (https)",
+   "type": 0,
+   "url": "https://jx.aidouer.net/?url="
+  },
+  {
+   "name": "咸鱼 (https)",
+   "type": 0,
+   "url": "https://jx.xymp4.cc/?url="
+  },
+  {
+   "name": "8090g (https)",
+   "type": 0,
+   "url": "https://www.8090g.cn/?url="
+  },
+  {
+   "name": "看看 (https)",
+   "type": 0,
+   "url": "https://jx.m3u8.pw/?url="
+  },
+  {
+   "name": "巧技",
+   "type": 1,
+   "url": "http://pan.qiaoji8.com/tvbox/neibu.php?url="
+  }
+ ],
+ "flags": [
+  "youku",
+  "优酷",
+  "qq",
+  "腾讯",
+  "腾讯视频",
+  "iqiyi",
+  "qiyi",
+  "奇艺",
+  "爱奇艺",
+  "m1905",
+  "xigua",
+  "letv",
+  "leshi",
+  "乐视",
+  "sohu",
+  "搜狐",
+  "tudou",
+  "mgtv",
+  "芒果",
+  "imgo",
+  "芒果TV",
+  "bilibili",
+  "哔哩哔哩",
+  "pptv",
+  "PPTV",
+  "wasu",
+  "funshion"
+ ]
+}

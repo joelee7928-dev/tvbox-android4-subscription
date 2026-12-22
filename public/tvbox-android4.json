@@ -1,0 +1,1279 @@
+{
+ "lives": [
+  {
+   "name": "默认直播(自有订阅) (https)",
+   "type": 0,
+   "url": "https://iptv.tsjy3703.kdns.fr/interface.m3u",
+   "playerType": 1,
+   "ua": "okhttp/3.8.1",
+   "timeout": 20,
+   "epg": "http://epg.cdn.loc.cc/?ch={name}&date={date}",
+   "logo": "https://logo.wyfc.qzz.io/{name}.png"
+  },
+  {
+   "name": "俊佬综合",
+   "type": 0,
+   "url": "http://home.jundie.top:81/Cat/tv/live.txt",
+   "playerType": 1,
+   "timeout": 20,
+   "epg": "http://epg.cdn.loc.cc/?ch={name}&date={date}",
+   "logo": "https://logo.wyfc.qzz.io/{name}.png"
+  },
+  {
+   "name": "小盒子直播",
+   "type": 0,
+   "url": "http://xhztv.top/xhz/live.txt",
+   "playerType": 1,
+   "timeout": 20,
+   "epg": "http://epg.cdn.loc.cc/?ch={name}&date={date}",
+   "logo": "https://logo.wyfc.qzz.io/{name}.png"
+  },
+  {
+   "name": "综合直播",
+   "type": 0,
+   "url": "http://193.123.86.190:14888/TV/iptv.php",
+   "playerType": 1,
+   "timeout": 20,
+   "epg": "http://epg.cdn.loc.cc/?ch={name}&date={date}",
+   "logo": "https://logo.wyfc.qzz.io/{name}.png"
+  },
+  {
+   "name": "zbds ipv4 (https)",
+   "type": 0,
+   "url": "https://live.zbds.top/tv/iptv4.m3u",
+   "playerType": 1,
+   "ua": "okhttp/3.8.1",
+   "timeout": 20,
+   "epg": "http://epg.cdn.loc.cc/?ch={name}&date={date}",
+   "logo": "https://logo.wyfc.qzz.io/{name}.png"
+  },
+  {
+   "name": "YanG综合 (https)",
+   "type": 0,
+   "url": "https://tv.iill.top/m3u/Gather",
+   "playerType": 1,
+   "ua": "okhttp/3.15",
+   "timeout": 20,
+   "epg": "http://epg.cdn.loc.cc/?ch={name}&date={date}"
+  },
+  {
+   "name": "咪咕 (https)",
+   "type": 0,
+   "url": "https://develop202.github.io/migu_video/interface.txt",
+   "playerType": 1,
+   "timeout": 20,
+   "epg": "http://epg.cdn.loc.cc/?ch={name}&date={date}"
+  },
+  {
+   "name": "Kimentanm (https)",
+   "type": 0,
+   "url": "https://ghproxy.net/https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
+   "playerType": 1,
+   "timeout": 20,
+   "epg": "http://epg.cdn.loc.cc/?ch={name}&date={date}",
+   "logo": "https://logo.wyfc.qzz.io/{name}.png"
+  },
+  {
+   "name": "B站直播 (https)",
+   "type": 0,
+   "url": "https://sub.ottiptv.cc/bililive.m3u",
+   "playerType": 1,
+   "timeout": 20
+  },
+  {
+   "name": "斗鱼一起看 (https)",
+   "type": 0,
+   "url": "https://sub.ottiptv.cc/douyuyqk.m3u",
+   "playerType": 1,
+   "timeout": 20
+  },
+  {
+   "name": "虎牙一起看 (https)",
+   "type": 0,
+   "url": "https://sub.ottiptv.cc/huyayqk.m3u",
+   "playerType": 1,
+   "timeout": 20
+  },
+  {
+   "name": "YY轮播 (https)",
+   "type": 0,
+   "url": "https://sub.ottiptv.cc/yylunbo.m3u",
+   "playerType": 1,
+   "timeout": 20
+  }
+ ],
+ "sites": [
+  {
+   "key": "a4_001_cs_hgyx_vip",
+   "name": "HG影视",
+   "type": 0,
+   "api": "http://cs.hgyx.vip/api2/provide/vod/at/xml/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_002_cs_hgyx_vip",
+   "name": "HG影视（备用)",
+   "type": 0,
+   "api": "http://cs.hgyx.vip/api/provide/vod/at/xml/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_003_6_qqqtv_top",
+   "name": "七七采集",
+   "type": 1,
+   "api": "http://6.qqqtv.top/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_004_hdzyk_com",
+   "name": "优选影视",
+   "type": 1,
+   "api": "http://hdzyk.com/inc/apijson.php",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_005_api_guangsuapi_com",
+   "name": "光速采集",
+   "type": 1,
+   "api": "http://api.guangsuapi.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_006_cj_bajiecaiji_com",
+   "name": "八戒资源",
+   "type": 0,
+   "api": "http://cj.bajiecaiji.com/inc/bjm3u8.php",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_007_d_xzam_cn",
+   "name": "分享云盘",
+   "type": 1,
+   "api": "http://d.xzam.cn/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_008_cj_baozi66_top",
+   "name": "包子采集",
+   "type": 1,
+   "api": "http://cj.baozi66.top:66/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_009_caiji_dyttzyapi_com",
+   "name": "天堂  采集",
+   "type": 1,
+   "api": "http://caiji.dyttzyapi.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_010_caiji_dyttzyapi_com",
+   "name": "天堂采集",
+   "type": 1,
+   "api": "http://caiji.dyttzyapi.com/api.php/provide/vod/from/dyttm3u8/at/m3u8/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_011_kuakezy1_com",
+   "name": "夸克资源",
+   "type": 1,
+   "api": "http://kuakezy1.com/api.php/provide/vod/from/M3U8kuake/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_012_tyyszy_com",
+   "name": "影视  天涯",
+   "type": 1,
+   "api": "http://tyyszy.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_013_154_219_117_232",
+   "name": "影视  建安",
+   "type": 1,
+   "api": "http://154.219.117.232:9981/jacloudapi.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_014_ffzy_tv",
+   "name": "影视  非凡直连",
+   "type": 1,
+   "api": "http://ffzy.tv/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "categories": [
+    "动作片",
+    "喜剧片",
+    "爱情片",
+    "科幻片",
+    "恐怖片",
+    "剧情片",
+    "战争片",
+    "国产剧",
+    "香港剧",
+    "韩国剧",
+    "欧美剧",
+    "记录片",
+    "台湾剧",
+    "日本剧",
+    "海外剧",
+    "泰国剧",
+    "大陆综艺",
+    "港台综艺",
+    "日韩综艺",
+    "欧美综艺",
+    "国产动漫",
+    "日韩动漫",
+    "欧美动漫",
+    "港台动漫",
+    "海外动漫"
+   ]
+  },
+  {
+   "key": "a4_015_tvbox_1_g5221611_deta_app",
+   "name": "搜狐php",
+   "type": 1,
+   "api": "http://tvbox-1-g5221611.deta.app/vod/sohu",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_016_api_xinlangapi_com",
+   "name": "新浪秒播",
+   "type": 1,
+   "api": "http://api.xinlangapi.com/xinlangapi.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_017_zuidazy_me",
+   "name": "最大资源",
+   "type": 1,
+   "api": "http://zuidazy.me/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_018_hucongrong_web3v_work",
+   "name": "淘片资源",
+   "type": 1,
+   "api": "http://hucongrong.web3v.work/风水/fxz/lib/apiv5585json.html",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_019_xzcjz_com",
+   "name": "熊掌采集",
+   "type": 1,
+   "api": "http://xzcjz.com/api.php/provide/vod/at/json",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_020_141_147_146_105",
+   "name": "祥子采集",
+   "type": 1,
+   "api": "http://141.147.146.105/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_021_playersll_gaoxin155_com_cn",
+   "name": "腾讯影视",
+   "type": 1,
+   "api": "http://playersll.gaoxin155.com.cn/api.php/provide/vod/from/qq/?at/xml/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_022_82_156_40_118",
+   "name": "至圣文宣",
+   "type": 1,
+   "api": "http://82.156.40.118:1234/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_023_cj_lziapi_com",
+   "name": "量子资源",
+   "type": 1,
+   "api": "http://cj.lziapi.com/api.php/provide/vod/?ac=list",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_024_sdzyapi_com",
+   "name": "闪电秒播",
+   "type": 1,
+   "api": "http://sdzyapi.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_025_cj_ffzyapi_com",
+   "name": "非凡",
+   "type": 1,
+   "api": "http://cj.ffzyapi.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_026_360zyzz_com",
+   "name": "360 (https)",
+   "type": 1,
+   "api": "https://360zyzz.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_027_tvbox_mv_leosam2048_repl_co",
+   "name": "MV视频 (https)",
+   "type": 1,
+   "api": "https://tvbox-mv--leosam2048.repl.co/mv/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_028_www_iqiyizyapi_com",
+   "name": "iQIYI采集 (https)",
+   "type": 1,
+   "api": "https://www.iqiyizyapi.com/api.php/provide/vod/?ac=list",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_029_ikunzyapi_com",
+   "name": "ikun  采集 (https)",
+   "type": 1,
+   "api": "https://ikunzyapi.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_030_www_77hanju_com",
+   "name": "七七韩剧 (https)",
+   "type": 1,
+   "api": "https://www.77hanju.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_031_cdk_centos_chat",
+   "name": "七之社区 (https)",
+   "type": 1,
+   "api": "https://cdk.centos.chat/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_032_yayazy2_com",
+   "name": "丫丫采集 (https)",
+   "type": 1,
+   "api": "https://yayazy2.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_033_leshiapi_com",
+   "name": "乐视 (https)",
+   "type": 1,
+   "api": "https://leshiapi.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_034_leshizyapi_com",
+   "name": "乐视影视 (https)",
+   "type": 1,
+   "api": "https://leshizyapi.com/api.php/provide/vod/at/json/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_035_oknnews_com",
+   "name": "九零采集 (https)",
+   "type": 1,
+   "api": "https://oknnews.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_036_xkanzy10_com",
+   "name": "享看就看 (https)",
+   "type": 1,
+   "api": "https://xkanzy10.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_037_ys_zf520_cn",
+   "name": "仗风前行 (https)",
+   "type": 1,
+   "api": "https://ys.zf520.cn/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_038_api_yyzy_tv_vip",
+   "name": "优质  采集 (https)",
+   "type": 1,
+   "api": "https://api.yyzy-tv.vip/inc/apijson.php",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_039_www_libhd_com",
+   "name": "分享libhd (https)",
+   "type": 1,
+   "api": "https://www.libhd.com/api.php/provide/vod/from/AL2/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_040_ys_cxkjg_cn",
+   "name": "创享  采集 (https)",
+   "type": 1,
+   "api": "https://ys.cxkjg.cn/api/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_041_huawei8_live",
+   "name": "华为吧采集 (https)",
+   "type": 1,
+   "api": "https://huawei8.live/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_042_cjhwba_com",
+   "name": "华为影吧 (https)",
+   "type": 1,
+   "api": "https://cjhwba.com/api.php/provide/vod/?ac=list",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_043_collect_wolongzyw_com",
+   "name": "卧龙秒播 (https)",
+   "type": 1,
+   "api": "https://collect.wolongzyw.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_044_collect_wolongzy_cc",
+   "name": "卧龙采集 (https)",
+   "type": 1,
+   "api": "https://collect.wolongzy.cc/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_045_49zyw_com",
+   "name": "四九资源 (https)",
+   "type": 1,
+   "api": "https://49zyw.com/api.php/provide/vod/?ac=list",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_046_pg_fenwe078_cf",
+   "name": "四圈  采集 (https)",
+   "type": 1,
+   "api": "https://pg.fenwe078.cf/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_047_damozy_com",
+   "name": "大漠孤烟 (https)",
+   "type": 1,
+   "api": "https://damozy.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_048_api_1080zyku_com",
+   "name": "天天影视 (https)",
+   "type": 1,
+   "api": "https://api.1080zyku.com/inc/apijson.php",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_049_tyyszyapi_com",
+   "name": "天涯采集 (https)",
+   "type": 1,
+   "api": "https://tyyszyapi.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_050_www_911ysw_top",
+   "name": "天翼采集 (https)",
+   "type": 1,
+   "api": "https://www.911ysw.top/tianyi.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_051_bycj_rytvapi_com",
+   "name": "如意 (https)",
+   "type": 1,
+   "api": "https://bycj.rytvapi.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_052_cj_rycjapi_com",
+   "name": "如意采集 (https)",
+   "type": 1,
+   "api": "https://cj.rycjapi.com/api.php/provide/vod/at/json/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_053_cj_vodimg_top",
+   "name": "影图秒播 (https)",
+   "type": 1,
+   "api": "https://cj.vodimg.top/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_054_360zy_com",
+   "name": "影视  360 (https)",
+   "type": 1,
+   "api": "https://360zy.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_055_api_ukuapi88_com",
+   "name": "影视  尤酷直连 (https)",
+   "type": 1,
+   "api": "https://api.ukuapi88.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "categories": [
+    "综艺",
+    "动漫",
+    "动作片",
+    "喜剧片",
+    "爱情片",
+    "科幻片",
+    "恐怖片",
+    "剧情片",
+    "战争片",
+    "国产剧",
+    "港澳剧",
+    "日剧",
+    "欧美剧",
+    "动漫电影",
+    "台湾剧",
+    "韩剧",
+    "泰剧",
+    "记录片",
+    "短剧",
+    "奇幻片",
+    "犯罪片"
+   ]
+  },
+  {
+   "key": "a4_056_api_juliang_live",
+   "name": "影视  巨量 (https)",
+   "type": 1,
+   "api": "https://api.juliang.live/api/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_057_api_wujinapi_com",
+   "name": "影视  无尽 (https)",
+   "type": 1,
+   "api": "https://api.wujinapi.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_058_xkykmovie_com",
+   "name": "影视  星光4K直连 (https)",
+   "type": 1,
+   "api": "https://xkykmovie.com/api/maccms",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "categories": [
+    "电影",
+    "电视剧",
+    "动漫",
+    "综艺",
+    "纪录片"
+   ]
+  },
+  {
+   "key": "a4_059_api_zuidapi_com",
+   "name": "影视  最大 (https)",
+   "type": 1,
+   "api": "https://api.zuidapi.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_060_jszyapi_com",
+   "name": "影视  极速直连 (https)",
+   "type": 1,
+   "api": "https://jszyapi.com/api.php/provide/vod/?ac=list",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "categories": [
+    "欧美剧",
+    "香港剧",
+    "韩剧",
+    "日剧",
+    "马泰剧",
+    "动作片",
+    "爱情片",
+    "喜剧片",
+    "科幻片",
+    "恐怖片",
+    "剧情片",
+    "战争片",
+    "记录片",
+    "动漫",
+    "内地剧",
+    "动画片",
+    "中国动漫",
+    "日本动漫",
+    " 欧美动漫",
+    "综艺",
+    "台湾剧",
+    "体育赛事",
+    "大陆综艺",
+    "日韩综艺",
+    "港台综艺",
+    "欧美综艺",
+    "灾难片",
+    "悬疑片",
+    "犯罪片",
+    "奇幻片",
+    "短剧"
+   ]
+  },
+  {
+   "key": "a4_061_api_dyttcj_com",
+   "name": "影视  电影天堂 (https)",
+   "type": 1,
+   "api": "https://api.dyttcj.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_062_caiji_moduapi_cc",
+   "name": "影视  魔都 (https)",
+   "type": 1,
+   "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_063_kuaiyun_api_com",
+   "name": "快云蓝光 (https)",
+   "type": 1,
+   "api": "https://kuaiyun-api.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_064_api_kuaifan_tv",
+   "name": "快帆采集 (https)",
+   "type": 1,
+   "api": "https://api.kuaifan.tv/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_065_kuaikan_api_com",
+   "name": "快看秒播 (https)",
+   "type": 1,
+   "api": "https://kuaikan-api.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_066_caiji_kczyapi_com",
+   "name": "快车秒播 (https)",
+   "type": 1,
+   "api": "https://caiji.kczyapi.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_067_caiji_kuaichezy_org",
+   "name": "快车采集 (https)",
+   "type": 1,
+   "api": "https://caiji.kuaichezy.org/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_068_api_xinlangapi_me",
+   "name": "新浪 (https)",
+   "type": 1,
+   "api": "https://api.xinlangapi.me/xinlangapi.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_069_api_wujinapi_me",
+   "name": "无尽 (https)",
+   "type": 1,
+   "api": "https://api.wujinapi.me/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_070_api_wujinapi_net",
+   "name": "无尽  采集 (https)",
+   "type": 1,
+   "api": "https://api.wujinapi.net/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_071_api_wuxianzy_net",
+   "name": "无限采集 (https)",
+   "type": 1,
+   "api": "https://api.wuxianzy.net/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_072_api_wwzy_tv",
+   "name": "旺旺  采集 (https)",
+   "type": 1,
+   "api": "https://api.wwzy.tv/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_073_www_xy1080_net",
+   "name": "星影相随 (https)",
+   "type": 1,
+   "api": "https://www.xy1080.net/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_074_www_inmi_app",
+   "name": "映迷映画 (https)",
+   "type": 1,
+   "api": "https://www.inmi.app/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_075_bfzyapi_com",
+   "name": "暴風  采集 (https)",
+   "type": 1,
+   "api": "https://bfzyapi.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_076_apibfzy_com",
+   "name": "暴風采集 (https)",
+   "type": 1,
+   "api": "https://apibfzy.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_077_zuida_xyz",
+   "name": "最大采集 (https)",
+   "type": 1,
+   "api": "https://zuida.xyz/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_078_jszy_tv",
+   "name": "极速资源 (https)",
+   "type": 1,
+   "api": "https://jszy.tv/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_079_m3u8_apiyhzy_com",
+   "name": "樱花  采集 (https)",
+   "type": 1,
+   "api": "https://m3u8.apiyhzy.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_080_haiwaikan_com",
+   "name": "海外看采集 (https)",
+   "type": 1,
+   "api": "https://haiwaikan.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_081_taopianapi_com",
+   "name": "淘片秒播 (https)",
+   "type": 1,
+   "api": "https://taopianapi.com/cjapi/mc/vod/json.html",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_082_ikunzyapi_com",
+   "name": "爱哭蓝光 (https)",
+   "type": 1,
+   "api": "https://ikunzyapi.com/api.php/provide/vod/from/ikm3u8/at/json",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_083_api_niuniuzy_me",
+   "name": "牛牛采集 (https)",
+   "type": 1,
+   "api": "https://api.niuniuzy.me/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_084_api_apibdzy_com",
+   "name": "百度采集 (https)",
+   "type": 1,
+   "api": "https://api.apibdzy.com/api.php/provide/vod?ac=list",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "categories": [
+    "国产动漫",
+    "日韩动漫",
+    "大陆剧",
+    "欧美剧",
+    "韩剧",
+    "日剧",
+    "动作片",
+    "喜剧片",
+    "爱情片",
+    "科幻片",
+    "恐怖片",
+    "剧情片",
+    "战争片"
+   ]
+  },
+  {
+   "key": "a4_085_suoniapi_com",
+   "name": "索尼  采集 (https)",
+   "type": 1,
+   "api": "https://suoniapi.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_086_suonizy_com",
+   "name": "索尼采集 (https)",
+   "type": 1,
+   "api": "https://suonizy.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_087_www_hongniuzy2_com",
+   "name": "红牛采集 (https)",
+   "type": 1,
+   "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_088_www_lovedan_net",
+   "name": "艾旦  采集 (https)",
+   "type": 1,
+   "api": "https://www.lovedan.net/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_089_mtzy1_com",
+   "name": "茅台 (https)",
+   "type": 1,
+   "api": "https://mtzy1.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_090_mtzy_me",
+   "name": "茅台  采集 (https)",
+   "type": 1,
+   "api": "https://mtzy.me/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_091_caiji_maotaizy_cc",
+   "name": "茅台采集 (https)",
+   "type": 0,
+   "api": "https://caiji.maotaizy.cc/api.php/provide/vod/from/mtm3u8/at/xml/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_092_www_huyaapi_com",
+   "name": "虎牙秒播 (https)",
+   "type": 1,
+   "api": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_093_caiji_dbzy5_com",
+   "name": "豆瓣  采集 (https)",
+   "type": 1,
+   "api": "https://caiji.dbzy5.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_094_hhzyapi_com",
+   "name": "豪华采集 (https)",
+   "type": 1,
+   "api": "https://hhzyapi.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_095_okzyw9_com",
+   "name": "资源采集 (https)",
+   "type": 1,
+   "api": "https://okzyw9.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_096_subocj_com",
+   "name": "速博 (https)",
+   "type": 1,
+   "api": "https://subocj.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_097_subocaiji_com",
+   "name": "速播  采集 (https)",
+   "type": 1,
+   "api": "https://subocaiji.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_098_lzzyapi_com",
+   "name": "量子 (https)",
+   "type": 1,
+   "api": "https://lzzyapi.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_099_jyzyapi_com",
+   "name": "金鹰  采集 (https)",
+   "type": 1,
+   "api": "https://jyzyapi.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_100_jinyingzy_com",
+   "name": "金鹰点播 (https)",
+   "type": 1,
+   "api": "https://jinyingzy.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_101_api_ffzyapi_com",
+   "name": "非凡 (https)",
+   "type": 1,
+   "api": "https://api.ffzyapi.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_102_p2100_net",
+   "name": "飘零影院 (https)",
+   "type": 1,
+   "api": "https://p2100.net/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_103_mozhuazy_com",
+   "name": "魔抓采集 (https)",
+   "type": 1,
+   "api": "https://mozhuazy.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_104_www_mdzyapi_com",
+   "name": "魔都 (https)",
+   "type": 1,
+   "api": "https://www.mdzyapi.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_105_www_moduzy_com",
+   "name": "魔都动漫 (https)",
+   "type": 1,
+   "api": "https://www.moduzy.com/api.php/provide/vod/?ac=list",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_106_api_ylzy_me",
+   "name": "鱼乐采集 (https)",
+   "type": 1,
+   "api": "https://api.ylzy.me/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_107_api_tiankongapi_com",
+   "name": "鸟叔采集 (https)",
+   "type": 1,
+   "api": "https://api.tiankongapi.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_108_json02_heimuer_xyz",
+   "name": "黑木耳  采集 (https)",
+   "type": 1,
+   "api": "https://json02.heimuer.xyz/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  },
+  {
+   "key": "a4_109_json_heimuer_xyz",
+   "name": "黑木耳采集 (https)",
+   "type": 1,
+   "api": "https://json.heimuer.xyz/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1
+  }
+ ],
+ "parses": [
+  {
+   "name": "Json聚合",
+   "type": 3,
+   "url": "Demo"
+  },
+  {
+   "name": "虾米 (https)",
+   "type": 0,
+   "url": "https://jx.xmflv.com/?url="
+  },
+  {
+   "name": "m3u8 (https)",
+   "type": 0,
+   "url": "https://jx.m3u8.tv/jiexi/?url="
+  },
+  {
+   "name": "云解析 (https)",
+   "type": 0,
+   "url": "https://jx.yparse.com/index.php?url="
+  },
+  {
+   "name": "盘古/PM (https)",
+   "type": 0,
+   "url": "https://www.playm3u8.cn/jiexi.php?url="
+  },
+  {
+   "name": "CK (https)",
+   "type": 0,
+   "url": "https://www.ckplayer.vip/jiexi/?url="
+  },
+  {
+   "name": "爱豆 (https)",
+   "type": 0,
+   "url": "https://jx.aidouer.net/?url="
+  },
+  {
+   "name": "咸鱼 (https)",
+   "type": 0,
+   "url": "https://jx.xymp4.cc/?url="
+  },
+  {
+   "name": "8090g (https)",
+   "type": 0,
+   "url": "https://www.8090g.cn/?url="
+  },
+  {
+   "name": "看看 (https)",
+   "type": 0,
+   "url": "https://jx.m3u8.pw/?url="
+  },
+  {
+   "name": "巧技",
+   "type": 1,
+   "url": "http://pan.qiaoji8.com/tvbox/neibu.php?url="
+  }
+ ],
+ "flags": [
+  "youku",
+  "优酷",
+  "qq",
+  "腾讯",
+  "腾讯视频",
+  "iqiyi",
+  "qiyi",
+  "奇艺",
+  "爱奇艺",
+  "m1905",
+  "xigua",
+  "letv",
+  "leshi",
+  "乐视",
+  "sohu",
+  "搜狐",
+  "tudou",
+  "mgtv",
+  "芒果",
+  "imgo",
+  "芒果TV",
+  "bilibili",
+  "哔哩哔哩",
+  "pptv",
+  "PPTV",
+  "wasu",
+  "funshion"
+ ]
+}
