@@ -8,6 +8,7 @@ type3 spider/drpy sites are incompatible with Android 4.x and dropped.
 lives/parses/flags come from base.json (curated template).
 """
 import base64, json, re, sys, urllib.request
+from urllib.parse import quote as _q
 from urllib.parse import urlparse, quote
 
 UA = {"User-Agent": "Mozilla/5.0"}
@@ -119,12 +120,54 @@ def collect():
     print(f"files={stats['files']} candidates={stats['seen']} kept={len(out)}", file=sys.stderr)
     return out
 
+DOUBAN_CATS = [("hot_movie", "热门电影", "movie", "热门"), ("hot_tv", "热门电视剧", "tv", "热门"),
+               ("top_movie", "高分电影", "movie", "豆瓣高分"), ("cn_tv", "国产剧", "tv", "国产剧")]
+
+def douban():
+    """Metadata-only chart (no play urls), refreshed daily with the subscription."""
+    classes, items, home = [], [], []
+    for tid, tname, typ, tag in DOUBAN_CATS:
+        url = ("https://movie.douban.com/j/search_subjects?type=%s&tag=%s&sort=recommend&page_limit=30&page_start=0"
+               % (typ, _q(tag)))
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/122 Safari/537.36", "Referer": "https://movie.douban.com/"})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                data = json.loads(r.read().decode("utf-8", "ignore"))
+        except Exception as e:
+            print(f"skip douban {tname}: {e}", file=sys.stderr); continue
+        subs = data.get("subjects") or []
+        if not subs:
+            continue
+        classes.append({"type_id": tid, "type_name": tname})
+        for it in subs:
+            rate = it.get("rate") or ""
+            items.append({"vod_id": str(it.get("id", "")), "type_id": tid,
+                          "vod_name": it.get("title", ""), "vod_pic": it.get("cover", ""),
+                          "vod_remarks": ("豆瓣 " + rate) if rate else "",
+                          "vod_douban_id": str(it.get("id", "")), "vod_douban_score": rate,
+                          "vod_content": "豆瓣榜单推荐，仅供选片参考，无播放地址。可在其它站点搜索片名观看。"})
+            if tid in ("hot_movie", "hot_tv"):
+                home.append({"id": str(it.get("id", "")), "title": it.get("title", ""),
+                             "cover": it.get("cover", ""), "rate": rate})
+    return classes, items, home
+
+
 def main():
     base = json.load(open("base.json", encoding="utf-8"))
     sites = collect()
     if len(sites) < 30:
         print("too few sites, aborting to avoid overwriting good config", file=sys.stderr)
         sys.exit(1)
+    classes, ditems, dhome = douban()
+    if ditems:
+        with open("public/douban.json", "w", encoding="utf-8") as f:
+            json.dump({"code": 1, "msg": "豆瓣榜单", "class": classes, "list": ditems}, f, ensure_ascii=False)
+        with open("public/douban-home.json", "w", encoding="utf-8") as f:
+            json.dump({"data": dhome}, f, ensure_ascii=False)
+        sites.insert(0, {"key": "douban_chart", "name": "豆瓣榜单 (https)", "type": 1,
+                         "api": "https://sub.tsjy3703.kdns.fr/douban.json",
+                         "searchable": 0, "quickSearch": 0, "filterable": 0})
+        print(f"douban items={len(ditems)} home={len(dhome)}", file=sys.stderr)
     cfg = {"lives": base["lives"], "sites": sites, "parses": base["parses"], "flags": base["flags"]}
     text = json.dumps(cfg, ensure_ascii=False, indent=1) + "\n"
     for path in ("tvbox-android4.json", "public/tvbox-android4.json", "public/index.json"):
