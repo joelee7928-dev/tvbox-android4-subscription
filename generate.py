@@ -153,36 +153,37 @@ def douban():
 
 
 def live48():
-    """央视频48台: CCTV1-17 + 31省级卫视, from own iptv relay playlist."""
+    """央视17+31卫视 from best-fan daily-checked list, verified m3u8."""
+    import concurrent.futures
     try:
-        text = fetch("https://iptv.tsjy3703.kdns.fr/interface.m3u")
+        text = fetch("https://raw.githubusercontent.com/best-fan/iptv-sources/master/cn_all.m3u8")
     except Exception as e:
         print(f"skip live48: {e}", file=sys.stderr); return
-    lines = text.splitlines()
-    cctv = {f"CCTV{i}" for i in range(1, 18)}
-    # relay/ysp-* 上游CDN常403返回错误文本, 优先同名非relay地址
-    alt = {}
-    for i, line in enumerate(lines[:-1]):
-        if line.startswith("#EXTINF") and "/relay/" not in lines[i+1]:
-            alt.setdefault(line.rsplit(",", 1)[-1].strip(), lines[i+1].strip())
-    out = ["#EXTM3U"]
-    for i, line in enumerate(lines[:-1]):
-        if 'group-title="央视频"' not in line:
-            continue
-        name = line.rsplit(",", 1)[-1].strip()
-        is_cctv = any(name.startswith(c) and not name[len(c):len(c)+1].isdigit() and "+" not in name and "4K" not in name and "8K" not in name for c in cctv)
-        is_weishi = name.endswith("卫视")
-        if is_cctv or is_weishi:
-            grp = "央视" if is_cctv else "卫视"
-            out.append(line.replace('group-title="央视频"', f'group-title="{grp}"'))
-            u = alt.get(name, lines[i+1].strip())
-            if is_cctv and u != lines[i+1].strip():
-                u = u + "#" + lines[i+1].strip()
-            out.append(u)
-    if len(out) > 20:
-        with open("public/live48.m3u", "w", encoding="utf-8") as f:
-            f.write("\n".join(out) + "\n")
-        print(f"live48 channels={(len(out)-1)//2}", file=sys.stderr)
+    lines=text.splitlines(); cand={}
+    for i,line in enumerate(lines[:-1]):
+        if line.startswith("#EXTINF"):
+            cand.setdefault(line.rsplit(",",1)[-1].strip(),[]).append(lines[i+1].strip())
+    def test(u):
+        try:
+            req=urllib.request.Request(u,headers={"User-Agent":"Mozilla/5.0"})
+            with urllib.request.urlopen(req,timeout=8) as r:
+                return b"#EXTM3U" in r.read(800)
+        except Exception: return False
+    urls=[u for v in cand.values() for u in v]
+    with concurrent.futures.ThreadPoolExecutor(30) as ex:
+        res=dict(zip(urls,ex.map(test,urls)))
+    cctv=[(f"CCTV{i}",n) for i,n in enumerate(["CCTV1综合","CCTV2财经","CCTV3综艺","CCTV4中文国际","CCTV5体育","CCTV6电影","CCTV7国防军事","CCTV8电视剧","CCTV9纪录","CCTV10科教","CCTV11戏曲","CCTV12社会与法","CCTV13新闻","CCTV14少儿","CCTV15音乐","CCTV16奥林匹克","CCTV17农业农村"],1)]
+    wei=["北京卫视","江苏卫视","东方卫视","浙江卫视","湖南卫视","湖北卫视","广东卫视","广西卫视","黑龙江卫视","海南卫视","重庆卫视","深圳卫视","四川卫视","河南卫视","东南卫视","贵州卫视","江西卫视","辽宁卫视","安徽卫视","河北卫视","山东卫视","天津卫视","吉林卫视","陕西卫视","宁夏卫视","内蒙古卫视","云南卫视","山西卫视","青海卫视","西藏卫视","新疆卫视"]
+    out=["#EXTM3U"]; ok=0
+    for key,name in cctv+[(w,w) for w in wei]:
+        good=[u for u in cand.get(key,[]) if res.get(u)]
+        if not good: continue
+        grp="央视" if key.startswith("CCTV") else "卫视"
+        out.append(f'#EXTINF:-1 tvg-name="{name}" group-title="{grp}",{name}')
+        out.append("#".join(good[:3])); ok+=1
+    if ok>20:
+        with open("public/live48.m3u","w",encoding="utf-8") as f: f.write("\n".join(out)+"\n")
+        print(f"live48 channels={ok}",file=sys.stderr)
 
 
 def main():
