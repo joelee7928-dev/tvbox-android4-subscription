@@ -120,7 +120,8 @@ def collect():
     print(f"files={stats['files']} candidates={stats['seen']} kept={len(out)}", file=sys.stderr)
     return out
 
-DOUBAN_CATS = [("hot_movie", "热门电影", "movie", "热门"), ("hot_tv", "热门电视剧", "tv", "热门"),
+DOUBAN_CATS = [("hot_movie", "热播电影", "movie", "热门"), ("hot_tv", "热播剧集", "tv", "热门"),
+               ("hot_variety", "热播综艺", "tv", "综艺"), ("hot_anime", "热播动漫", "tv", "日本动画"),
                ("top_movie", "高分电影", "movie", "豆瓣高分"), ("cn_tv", "国产剧", "tv", "国产剧")]
 
 def douban():
@@ -146,9 +147,8 @@ def douban():
                           "vod_remarks": ("豆瓣 " + rate) if rate else "",
                           "vod_douban_id": str(it.get("id", "")), "vod_douban_score": rate,
                           "vod_content": "豆瓣榜单推荐，仅供选片参考，无播放地址。可在其它站点搜索片名观看。"})
-            if tid in ("hot_movie", "hot_tv"):
-                home.append({"id": str(it.get("id", "")), "title": it.get("title", ""),
-                             "cover": it.get("cover", ""), "rate": rate})
+            home.append({"id": str(it.get("id", "")), "title": it.get("title", ""),
+                         "cover": it.get("cover", ""), "rate": rate, "cat": tname})
     return classes, items, home
 
 
@@ -179,8 +179,11 @@ def live48():
         good=[u for u in cand.get(key,[]) if res.get(u)]
         if not good: continue
         grp="央视" if key.startswith("CCTV") else "卫视"
-        out.append(f'#EXTINF:-1 tvg-name="{name}" group-title="{grp}",{name}')
-        out.append("#".join(good[:3])); ok+=1
+        good.sort(key=lambda u: not u.startswith("https://"))
+        for u in good[:3]:
+            out.append(f'#EXTINF:-1 tvg-name="{name}" group-title="{grp}",{name}')
+            out.append(u)
+        ok+=1
     if ok>20:
         with open("public/live48.m3u","w",encoding="utf-8") as f: f.write("\n".join(out)+"\n")
         print(f"live48 channels={ok}",file=sys.stderr)
