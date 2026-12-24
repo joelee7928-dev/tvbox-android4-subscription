@@ -160,6 +160,11 @@ def live48():
         print(f"skip live48: {e}", file=sys.stderr); return
     lines = text.splitlines()
     cctv = {f"CCTV{i}" for i in range(1, 18)}
+    # relay/ysp-* 上游CDN常403返回错误文本, 优先同名非relay地址
+    alt = {}
+    for i, line in enumerate(lines[:-1]):
+        if line.startswith("#EXTINF") and "/relay/" not in lines[i+1]:
+            alt.setdefault(line.rsplit(",", 1)[-1].strip(), lines[i+1].strip())
     out = ["#EXTM3U"]
     for i, line in enumerate(lines[:-1]):
         if 'group-title="央视频"' not in line:
@@ -170,7 +175,7 @@ def live48():
         if is_cctv or is_weishi:
             grp = "央视" if is_cctv else "卫视"
             out.append(line.replace('group-title="央视频"', f'group-title="{grp}"'))
-            out.append(lines[i+1].strip())
+            out.append(alt.get(name, lines[i+1].strip()))
     if len(out) > 20:
         with open("public/live48.m3u", "w", encoding="utf-8") as f:
             f.write("\n".join(out) + "\n")
