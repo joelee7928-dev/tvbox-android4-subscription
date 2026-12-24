@@ -152,6 +152,31 @@ def douban():
     return classes, items, home
 
 
+def live48():
+    """央视频48台: CCTV1-17 + 31省级卫视, from own iptv relay playlist."""
+    try:
+        text = fetch("https://iptv.tsjy3703.kdns.fr/interface.m3u")
+    except Exception as e:
+        print(f"skip live48: {e}", file=sys.stderr); return
+    lines = text.splitlines()
+    cctv = {f"CCTV{i}" for i in range(1, 18)}
+    out = ["#EXTM3U"]
+    for i, line in enumerate(lines[:-1]):
+        if 'group-title="央视频"' not in line:
+            continue
+        name = line.rsplit(",", 1)[-1].strip()
+        is_cctv = any(name.startswith(c) and not name[len(c):len(c)+1].isdigit() and "+" not in name and "4K" not in name and "8K" not in name for c in cctv)
+        is_weishi = name.endswith("卫视")
+        if is_cctv or is_weishi:
+            grp = "央视" if is_cctv else "卫视"
+            out.append(line.replace('group-title="央视频"', f'group-title="{grp}"'))
+            out.append(lines[i+1].strip())
+    if len(out) > 20:
+        with open("public/live48.m3u", "w", encoding="utf-8") as f:
+            f.write("\n".join(out) + "\n")
+        print(f"live48 channels={(len(out)-1)//2}", file=sys.stderr)
+
+
 def main():
     base = json.load(open("base.json", encoding="utf-8"))
     sites = collect()
@@ -168,6 +193,7 @@ def main():
                          "api": "https://sub.tsjy3703.kdns.fr/douban.json",
                          "searchable": 0, "quickSearch": 0, "filterable": 0})
         print(f"douban items={len(ditems)} home={len(dhome)}", file=sys.stderr)
+    live48()
     cfg = {"lives": base["lives"], "sites": sites, "parses": base["parses"], "flags": base["flags"]}
     text = json.dumps(cfg, ensure_ascii=False, indent=1) + "\n"
     for path in ("tvbox-android4.json", "public/tvbox-android4.json", "public/index.json"):
