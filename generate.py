@@ -175,7 +175,10 @@ def live48():
         if is_cctv or is_weishi:
             grp = "央视" if is_cctv else "卫视"
             out.append(line.replace('group-title="央视频"', f'group-title="{grp}"'))
-            out.append(alt.get(name, lines[i+1].strip()))
+            u = alt.get(name, lines[i+1].strip())
+            if is_cctv and u != lines[i+1].strip():
+                u = u + "#" + lines[i+1].strip()
+            out.append(u)
     if len(out) > 20:
         with open("public/live48.m3u", "w", encoding="utf-8") as f:
             f.write("\n".join(out) + "\n")
