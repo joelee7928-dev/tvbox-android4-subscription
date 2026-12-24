@@ -176,7 +176,7 @@ def live48():
     wei=["北京卫视","江苏卫视","东方卫视","浙江卫视","湖南卫视","湖北卫视","广东卫视","广西卫视","黑龙江卫视","海南卫视","重庆卫视","深圳卫视","四川卫视","河南卫视","东南卫视","贵州卫视","江西卫视","辽宁卫视","安徽卫视","河北卫视","山东卫视","天津卫视","吉林卫视","陕西卫视","宁夏卫视","内蒙古卫视","云南卫视","山西卫视","青海卫视","西藏卫视","新疆卫视"]
     out=["#EXTM3U"]; ok=0
     for key,name in cctv+[(w,w) for w in wei]:
-        good=[u for u in cand.get(key,[]) if res.get(u)]
+        good=[u for u in cand.get(key,[]) if res.get(u) and "cmsrict.com" not in u]
         if not good: continue
         grp="央视" if key.startswith("CCTV") else "卫视"
         good.sort(key=lambda u: not u.startswith("https://"))
